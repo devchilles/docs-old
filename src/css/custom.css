@@ -29,6 +29,11 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
+.theme-doc-markdown {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
 .header-github-link::before {
   content: '';
   width: 24px;
